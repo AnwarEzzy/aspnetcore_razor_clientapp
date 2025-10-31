@@ -1,0 +1,25 @@
+﻿@page
+@model Razor_Manipulation_tp.Pages.pagesRazor.exemple1Model
+@{
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Exemple 1</title>
+    </head>
+    <body>
+        <h2>Exemple de page razor</h2>
+        <!‐‐Un commentaire HTML‐‐>
+        @* Un commentaire RAZOR*@ 
+            @{
+            //Un commentaire C#
+            /*
+            un commentaire C#
+            */
+            string message = "Une première page ASP.NET ";
+        }
+        <p>
+            Page:@message
+        </p>
+    </body>
+    </html>
+}

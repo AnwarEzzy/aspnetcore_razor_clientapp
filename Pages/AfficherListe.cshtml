@@ -1,0 +1,48 @@
+﻿@page
+@model Razor_Manipulation_tp.Pages.AfficherListeModel
+@{
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voici la liste des clients</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 8px; 
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h2>Les clients</h2>
+    <table>
+        <tr>
+            <th>Nom</th>
+            <th>Prénom</th>
+            <th>Téléphone</th>
+            <th>Adresse</th>
+        </tr>
+        @{
+            List<Client> liste = (new listeclient()).GetListeclients();
+            foreach (Client c in liste)
+            {
+                <tr>
+                    <td>@c.nom</td>
+                    <td>@c.prenom</td>
+                    <td>@c.telephone</td>
+                    <td>@c.adresse</td>
+                </tr>
+            }
+        }
+    </table>
+</body>
+</html>
